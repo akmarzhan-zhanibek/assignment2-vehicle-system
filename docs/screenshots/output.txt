@@ -1,0 +1,15 @@
+----------------------------------------
+Car (Toyota): Starting Hybrid ignition.
+Car: 2024 Toyota | Doors: 4 | Fuel: Hybrid
+Driver: Arman Suleimenov | License: KZ-948271
+Car (Toyota): Turning off engine.
+----------------------------------------
+Motorcycle (Yamaha): Ignition engaged.
+Motorcycle: 2022 Yamaha | Sidecar: No
+Driver: Dana Karimova | License: KZ-510394
+Motorcycle (Yamaha): Engine stopped.
+----------------------------------------
+Truck (Volvo): Heavy-duty diesel engine started.
+Truck: 2023 Volvo | Capacity: 18.5t | Axles: 3
+Driver: Arman Suleimenov | License: KZ-948271
+Truck (Volvo): Air brakes set, engine stopped.
